@@ -1,0 +1,52 @@
+name: Deploy GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract site and prepare artifact
+        run: |
+          set -e
+          if [ ! -f index.html ] && [ -f html-layout-generator.zip ]; then
+            rm -rf .extracted && mkdir .extracted
+            unzip -q -o html-layout-generator.zip -d .extracted
+            index=$(find .extracted -name index.html -print | awk '{print length, $0}' | sort -n | head -1 | cut -d' ' -f2-)
+            test -n "$index"
+            src=$(dirname "$index")
+            echo "Site root: $src"
+            cp -a "$src"/. .
+            rm -rf .extracted
+            git restore .github 2>/dev/null || true
+            git clean -fd .github
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git diff --cached --quiet || git commit -m "Extract site files from zip"
+            git push origin HEAD:main
+          fi
+          rm -rf _site && mkdir _site
+          rsync -a --exclude=.git --exclude=.github --exclude=_site --exclude=html-layout-generator.zip ./ _site/
+          ls -la _site
+          test -f _site/index.html
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
