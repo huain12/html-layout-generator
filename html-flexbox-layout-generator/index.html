@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTML Flexbox Layout Generator — Free Online with Live Preview | LayoutLab</title>
+<meta name="description" content="Free flexbox generator: direction, justify-content, align-items, wrap and gap with live preview and copy-ready flex HTML CSS code.">
+<meta name="keywords" content="flexbox generator, css flexbox generator, justify content generator, flex layout html css">
+<link rel="canonical" href="https://huain12.github.io/html-layout-generator/html-flexbox-layout-generator/index.html">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0f14">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff7f2">
+<meta property="og:type" content="website"><meta property="og:title" content="HTML Flexbox Layout Generator — Free Online with Live Preview | LayoutLab">
+<meta property="og:description" content="Free flexbox generator: direction, justify-content, align-items, wrap and gap with live preview and copy-ready flex HTML CSS code."><meta property="og:url" content="https://huain12.github.io/html-layout-generator/html-flexbox-layout-generator/index.html">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="HTML Flexbox Layout Generator — Free Online with Live Preview | LayoutLab">
+<meta name="twitter:description" content="Free flexbox generator: direction, justify-content, align-items, wrap and gap with live preview and copy-ready flex HTML CSS code.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<!-- GSC/Bing verification: paste meta tags here -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EQZFM4MF0B');</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "HTML Flexbox Layout Generator", "applicationCategory": "DeveloperApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://huain12.github.io/html-layout-generator/html-flexbox-layout-generator/", "description": "Free flexbox generator: direction, justify-content, align-items, wrap and gap with live preview and copy-ready flex HTML CSS code."}</script>
+</head>
+<body data-tool="flex">
+<header><div class="wrap nav">
+<a class="logo" href="../"><span class="logo-mark">▦</span>LayoutLab</a>
+<button class="burger" id="burger" aria-label="Menu">☰</button>
+<nav id="main-nav">
+<a href="../html-card-generator/">Card</a><a href="../html-grid-layout-generator/">Grid</a>
+<a href="../html-flexbox-layout-generator/">Flexbox</a><a href="../articles/">Articles</a>
+<a href="../about/">About</a>
+</nav>
+<button class="theme-btn" id="theme-toggle" aria-label="Toggle theme">◐ Theme</button>
+</div></header>
+<main class="wrap"><p class="crumbs"><a href="../">Home</a> › HTML Flexbox Layout Generator</p>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90"></div><div class="ad-slot" data-ad-slot data-ad-size="300x250"></div>
+<section class="hero"><h1>HTML Flexbox Layout Generator</h1><p>Create a flexbox layout with direction, justify-content, align-items, wrap and gap — preview instantly and copy the HTML and CSS.</p></section>
+<div class="tool-layout">
+<section class="panel tool-form"><h2>Settings</h2><div class="field"><label>Flex direction</label><select id="f-direction" data-default="row"><option value="row" selected>Row</option><option value="row-reverse">Row reverse</option><option value="column">Column</option><option value="column-reverse">Column reverse</option></select></div><div class="row2"><div class="field"><label>Justify content</label><select id="f-justify" data-default="flex-start"><option value="flex-start" selected>Flex start</option><option value="center">Center</option><option value="flex-end">Flex end</option><option value="space-between">Space between</option><option value="space-around">Space around</option><option value="space-evenly">Space evenly</option></select></div><div class="field"><label>Align items</label><select id="f-align" data-default="stretch"><option value="stretch" selected>Stretch</option><option value="flex-start">Flex start</option><option value="center">Center</option><option value="flex-end">Flex end</option><option value="baseline">Baseline</option></select></div></div><div class="row2"><div class="field"><label>Flex wrap</label><select id="f-wrap" data-default="wrap"><option value="wrap" selected>Wrap</option><option value="nowrap">No wrap</option><option value="wrap-reverse">Wrap reverse</option></select></div><div class="field"><label>Gap (px)</label><input type="number" id="f-gap" value="16" min="0" max="80" data-default="16"></div></div><div class="field"><label>Number of items</label><input type="number" id="f-items" value="4" min="1" max="40" data-default="4"></div><div class="row2"><div class="field"><label>Item base width (px)</label><input type="number" id="f-iwidth" value="160" min="40" max="600" data-default="160"></div><div class="field"><label>Item min height (px)</label><input type="number" id="f-iheight" value="90" min="30" max="600" data-default="90"></div></div><div class="row2"><div class="field"><label>Item background</label><input type="color" id="f-bg" value="#eef2ff" data-default="#eef2ff"></div><div class="field"><label>Item border</label><input type="color" id="f-border" value="#b9c6ff" data-default="#b9c6ff"></div></div><div class="field"><label>Responsive (stack on mobile)</label><input type="checkbox" id="f-responsive" checked data-default="1"> Stack items on small screens</div>
+<div class="actions"><button class="btn ghost" id="btn-preset" data-preset='{"f-direction":"row","f-justify":"space-between","f-align":"center","f-items":"3","f-gap":"24"}'>Load preset</button>
+<button class="btn ghost" id="btn-reset">Reset</button><button class="btn ghost" id="btn-clear">Clear text</button></div></section>
+<section class="panel"><h2>Live preview</h2><div id="preview"></div>
+<h2 style="margin-top:22px">Generated HTML + CSS</h2>
+<textarea id="output" readonly aria-label="Generated code"></textarea>
+<div class="actions"><button class="btn" id="btn-copy">Copy code</button>
+<button class="btn ghost" id="btn-download">Download HTML</button></div></section>
+</div><article class="prose reveal"><h2>About the HTML Flexbox Layout Generator</h2><p>Free flexbox generator: direction, justify-content, align-items, wrap and gap with live preview and copy-ready flex HTML CSS code. Adjust the settings on the left and the preview and generated code update instantly. When it looks right, copy the code or download a complete HTML file. The output is plain HTML and CSS with a single class prefix, so it will not clash with your existing styles, and it works in any modern browser without libraries.</p>
+<p>Tip: start from the preset, then change one setting at a time so you can see exactly what each property does. That is the fastest way to learn layout CSS while still shipping real code.</p></article><section class="faq reveal"><h2>Frequently asked questions</h2><details><summary>What does justify-content do?</summary><p>It distributes items along the main axis — for a row, that is horizontal spacing such as center or space-between.</p></details><details><summary>Why do my flex items wrap?</summary><p>With flex-wrap: wrap, items that no longer fit move to a new line instead of shrinking or overflowing.</p></details><details><summary>Is flexbox supported in all browsers?</summary><p>Yes, flexbox and the gap property are supported in all modern browsers.</p></details></section><section><h2>More free layout tools</h2><div class="grid"><div class="card reveal" data-search="HTML Card Generator html card generator, css card generator, card html code, responsive card css"><div class="icon">🃏</div><h3>HTML Card Generator</h3><p>Generate customizable HTML cards with title, image, button, shadow and hover effects — free card HTML CSS generator with live preview.</p><a class="btn" href="../html-card-generator/">Open tool</a></div><div class="card reveal" data-search="HTML Grid Layout Generator css grid generator, html grid layout generator, grid template columns generator, responsive grid css"><div class="icon">▦</div><h3>HTML Grid Layout Generator</h3><p>Free CSS grid generator: set columns, rows, gaps and responsive breakpoints, preview live and copy clean grid HTML and CSS code.</p><a class="btn" href="../html-grid-layout-generator/">Open tool</a></div></div></section>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90"></div><div class="ad-slot" data-ad-slot data-ad-size="300x250"></div><div class="ad-slot" data-ad-slot data-ad-size="468x60"></div><div class="ad-slot" data-ad-slot data-ad-size="300x250"></div>
+<div class="share"><a class="btn ghost" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?url=https://huain12.github.io/html-layout-generator/html-flexbox-layout-generator/index.html">Share on X</a>
+<a class="btn ghost" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https://huain12.github.io/html-layout-generator/html-flexbox-layout-generator/index.html">Facebook</a>
+<a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/?text=https://huain12.github.io/html-layout-generator/html-flexbox-layout-generator/index.html">WhatsApp</a>
+<button class="btn ghost" id="copy-link">Copy link</button></div>
+<div class="ad-slot" data-ad-slot data-ad-size="728x90"></div><div class="ad-slot" data-ad-slot data-ad-size="300x250"></div>
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><strong>LayoutLab</strong><p>Free HTML layout generators — cards, CSS grid and flexbox with live preview.</p></div>
+<div><strong>Tools</strong><a href="../html-card-generator/">HTML Card Generator</a><a href="../html-grid-layout-generator/">HTML Grid Layout Generator</a><a href="../html-flexbox-layout-generator/">HTML Flexbox Layout Generator</a></div>
+<div><strong>Site</strong><a href="../articles/">Articles</a><a href="../about/">About</a><a href="../contact/">Contact</a><a href="../privacy-policy/">Privacy Policy</a><a href="../terms/">Terms</a></div>
+<div><strong>More</strong><a href="https://github.com/huain12" rel="noopener">GitHub profile</a><a href="https://github.com/huain12/html-layout-generator" rel="noopener">This site on GitHub</a></div>
+</div><p>© 2026 LayoutLab. Tools run locally in your browser.</p></div></footer>
+<script src="../assets/app.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/ads.js"></script>
+</body></html>
